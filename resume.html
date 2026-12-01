@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14243a">
+  <meta name="description" content="Cortez Hale's resume, experience, technical skills, education, and certifications.">
+  <title>Cortez Hale | Resume</title>
+  <style>
+    :root { color-scheme: light; --ink: #172234; --muted: #4c5868; --line: #d9e0e9; --blue: #204e7a; --lime: #c8e85b; font-family: 'Segoe UI', system-ui, sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #eef2f6; color: var(--ink); font-size: 16px; line-height: 1.5; }
+    a { color: var(--blue); }
+    .toolbar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; max-width: 58rem; margin: 1.5rem auto; padding: 0 1rem; }
+    .toolbar a { font-weight: 700; text-decoration: none; }
+    .button { display: inline-flex; align-items: center; min-height: 2.75rem; padding: .55rem 1rem; border: 0; border-radius: .4rem; background: var(--blue); color: #fff; font: inherit; font-weight: 700; text-decoration: none; cursor: pointer; }
+    .button:hover { background: #163c60; }
+    .resume { max-width: 58rem; margin: 0 auto 2rem; padding: clamp(1.5rem, 5vw, 3.5rem); background: #fff; box-shadow: 0 1rem 3rem #14243a12; }
+    .resume-header { padding-bottom: 1.5rem; border-bottom: 3px solid var(--lime); }
+    h1, h2, h3, p { margin: 0; }
+    h1 { font-size: clamp(2.4rem, 6vw, 3.8rem); line-height: 1; letter-spacing: -.04em; }
+    .subtitle { margin-top: .55rem; color: var(--blue); font-weight: 750; letter-spacing: .02em; }
+    .contact { display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; margin-top: 1rem; color: var(--muted); }
+    .contact a { text-decoration: none; }
+    .summary { margin-top: 1.4rem; color: var(--muted); font-size: 1.02rem; }
+    .section { margin-top: 1.65rem; }
+    h2 { padding-bottom: .45rem; border-bottom: 1px solid var(--line); color: var(--blue); font-size: 1.15rem; letter-spacing: .06em; text-transform: uppercase; }
+    .skills { display: flex; flex-wrap: wrap; gap: .5rem; margin: .8rem 0 0; padding: 0; list-style: none; }
+    .skills li { padding: .3rem .65rem; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font-size: .9rem; }
+    .entry { margin-top: 1rem; break-inside: avoid; }
+    .entry-heading { display: flex; justify-content: space-between; gap: .4rem 1rem; flex-wrap: wrap; }
+    h3 { font-size: 1.02rem; }
+    .role, .date { color: var(--muted); }
+    .date { font-size: .95rem; }
+    ul { margin: .45rem 0 0; padding-left: 1.2rem; color: var(--muted); }
+    li + li { margin-top: .22rem; }
+    .compact { margin-top: .6rem; }
+    @media (max-width: 40rem) { .toolbar { margin: 1rem auto; } .resume { margin-bottom: 0; } }
+    @media print {
+      @page { size: letter; margin: .55in; }
+      body { background: #fff; font-size: 10.5pt; }
+      .toolbar { display: none; }
+      .resume { max-width: none; margin: 0; padding: 0; box-shadow: none; }
+      .section { margin-top: 1.1rem; }
+      .entry { margin-top: .7rem; }
+      .skills { gap: .3rem; }
+      .skills li { padding: .15rem .45rem; }
+      a { color: inherit; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="toolbar" aria-label="Resume actions">
+    <a href="/">Back to portfolio</a>
+    <button class="button" type="button" onclick="window.print()">Print or save as PDF</button>
+  </nav>
+  <main class="resume">
+    <header class="resume-header">
+      <h1>Cortez Hale</h1>
+      <p class="subtitle">Aspiring Technology Professional | Entry-Level Tech Candidate</p>
+      <p class="contact"><span>Milwaukee, WI</span><a href="tel:+14149829328">414-982-9328</a><a href="mailto:Callmetez33@gmail.com">Callmetez33@gmail.com</a></p>
+      <p class="summary">Creative and curious technology trainee seeking an entry-level opportunity to apply developing technical skills, gain hands-on experience, and continue learning. Building knowledge in C#, JavaScript, SQL, and programming fundamentals while exploring software development, databases, and game development. Brings a strong work ethic, attention to detail, adaptability, and experience in manufacturing, field operations, and team environments.</p>
+    </header>
+
+    <section class="section" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Core competencies</h2>
+      <ul class="skills"><li>Creative problem-solving</li><li>Programming fundamentals</li><li>Software development</li><li>Game design</li><li>C# (learning)</li><li>JavaScript (learning)</li><li>SQL fundamentals</li><li>Godot Engine</li><li>GDScript (learning)</li><li>Technical troubleshooting</li><li>Team collaboration</li><li>Adaptability</li><li>Attention to detail</li><li>Workplace safety</li></ul>
+    </section>
+
+    <section class="section" aria-labelledby="experience-heading">
+      <h2 id="experience-heading">Professional experience</h2>
+      <article class="entry">
+        <div class="entry-heading"><div><h3>USIC</h3><p class="role">Utility Locator | Milwaukee, WI</p></div><p class="date">2026</p></div>
+        <ul><li>Follow established procedures and safety requirements while completing assigned field tasks.</li><li>Locate and identify underground utility infrastructure using specialized equipment and established work processes.</li><li>Document and communicate field findings accurately; adapt independently to changing schedules and job requirements.</li></ul>
+      </article>
+      <article class="entry">
+        <div class="entry-heading"><div><h3>Regal Rexnord</h3><p class="role">Machine Operator | New Berlin, WI</p></div><p class="date">2025–2026</p></div>
+        <ul><li>Operated and monitored automated manufacturing equipment to meet quality and production specifications.</li><li>Measured and inspected products using precision instruments; read work orders, specifications, and blueprints to set up production.</li><li>Adjusted machine settings, resolved jams and malfunctions, and followed safety procedures in a fast-paced environment.</li></ul>
+      </article>
+      <article class="entry">
+        <div class="entry-heading"><div><h3>GreenCorps Chicago</h3><p class="role">Crew Member | Chicago, IL</p></div><p class="date">2023–2024</p></div>
+        <ul><li>Supported ecological restoration in forests, wetlands, and prairies by removing invasive plants and maintaining natural areas.</li><li>Operated landscaping and restoration equipment, prepared sites, and maintained installations through weeding, edging, and mulching.</li><li>Followed project plans and collaborated with crew members while maintaining safety and productivity.</li></ul>
+      </article>
+      <article class="entry">
+        <div class="entry-heading"><div><h3>MV Transportation</h3><p class="role">Bus Attendant | Chicago, IL</p></div><p class="date">2022–2023</p></div>
+        <ul><li>Helped ensure students' safety during morning and afternoon transportation.</li><li>Assisted with vehicle inspections, maintained a safe bus environment, and communicated safety rules to students.</li><li>Worked with drivers and used conflict-resolution skills to support reliable, organized transportation.</li></ul>
+      </article>
+    </section>
+
+    <section class="section" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects and technical development</h2>
+      <article class="entry">
+        <div class="entry-heading"><div><h3>Something's Phishy</h3><p class="role">Independent game development project | Godot, GDScript</p></div><p class="date">Completed</p></div>
+        <ul><li>Created a 2D side-scrolling game that teaches players to recognize phishing clues through an interactive investigation.</li><li>Designed gameplay around collecting evidence, connecting clues on an evidence board, unlocking levels, and answering a final police-report quiz.</li><li>Built programming, debugging, game-design, and iterative problem-solving skills through hands-on development.</li></ul>
+      </article>
+    </section>
+
+    <section class="section" aria-labelledby="education-heading">
+      <h2 id="education-heading">Education and professional development</h2>
+      <article class="entry">
+        <div class="entry-heading"><div><h3>I.C. Stars</h3><p class="role">Technology, Business &amp; Leadership Training Program | Milwaukee, WI</p></div><p class="date">August 2026–Present</p></div>
+        <ul><li>Develop technical and programming knowledge through hands-on projects and collaborative learning.</li><li>Build experience with SQL, relational databases, data management, development tools, and project workflows.</li><li>Strengthen problem-solving, communication, teamwork, and leadership skills.</li></ul>
+      </article>
+      <article class="entry compact"><div class="entry-heading"><div><h3>North Lawndale College Prep</h3><p class="role">High School Diploma | Chicago, IL</p></div><p class="date">2018</p></div></article>
+    </section>
+
+    <section class="section" aria-labelledby="certifications-heading">
+      <h2 id="certifications-heading">Certifications and additional training</h2>
+      <p class="role" style="margin-top:.7rem">GreenCorps Chicago | 2023</p>
+      <ul><li>First Aid and CPR</li><li>10-Hour OSHA Safety and Health Standards</li><li>40-Hour Hazmat</li><li>Illinois Pesticide License</li><li>Midwest Ecological Prescription Burn</li><li>Horticulture Plant Basics</li><li>Invasive Species Identification</li><li>Green Infrastructure</li></ul>
+    </section>
+
+    <section class="section" aria-labelledby="learning-heading">
+      <h2 id="learning-heading">Technical learning</h2>
+      <ul><li><strong>Programming:</strong> C#, JavaScript fundamentals, programming logic, and debugging.</li><li><strong>Databases:</strong> SQL, relational database concepts, and data filtering.</li><li><strong>Game development:</strong> Godot Engine, GDScript, and game-design fundamentals.</li><li><strong>Development:</strong> Technical problem-solving, project workflows, and collaborative development.</li></ul>
+    </section>
+  </main>
+</body>
+</html>
