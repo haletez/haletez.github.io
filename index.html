@@ -83,6 +83,29 @@
     details { margin-top: 1.1rem; padding-top: .9rem; border-top: 1px solid var(--line); }
     summary { width: fit-content; padding-block: .25rem; cursor: pointer; font-weight: 700; }
     summary:hover { color: var(--lime); }
+    .resume-card { margin-top: 1.4rem; padding: clamp(1.2rem, 3vw, 2rem); border: 1px solid var(--line); border-radius: .9rem; background: var(--card); }
+    .resume-contact { margin-top: .8rem; color: var(--muted); }
+    .resume-summary { max-width: 58rem; margin-top: 1rem; color: var(--muted); }
+    .resume-actions { display: flex; gap: .75rem; flex-wrap: wrap; margin-top: 1rem; }
+    .resume-details { margin-top: 1.4rem; }
+    .resume-content { max-width: 58rem; margin-top: 1rem; color: var(--muted); }
+    .resume-content h3 { margin-top: 1.5rem; color: var(--ink); font-size: 1.35rem; letter-spacing: -.02em; }
+    .resume-content h4 { margin-top: 1.05rem; color: var(--ink); font-size: 1rem; letter-spacing: 0; }
+    .resume-content p, .resume-content ul { margin-top: .4rem; }
+    .resume-content ul { padding-left: 1.25rem; }
+    .resume-content li + li { margin-top: .25rem; }
+    @media print {
+      body, body * { visibility: hidden !important; }
+      #resume, #resume * { visibility: visible !important; }
+      #resume { position: absolute; inset: 0; width: 100%; padding: 0; border: 0; }
+      #resume .resume-card { padding: 0; border: 0; background: #fff; color: #111; }
+      #resume .resume-contact, #resume .resume-summary, #resume .resume-content { color: #222; }
+      #resume .resume-content h3, #resume .resume-content h4 { color: #111; }
+      #resume .resume-actions { display: none !important; }
+      #resume details:not([open]) > :not(summary) { display: block !important; }
+      #resume a { color: #111; text-decoration: none; }
+      #resume .resume-details { border: 0; }
+    }
     .about { display: grid; grid-template-columns: .7fr 1.3fr; gap: 1.25rem 2.5rem; }
     .about-copy { margin-top: 0; max-width: 42rem; }
     .about-copy p + p { margin-top: .8rem; }
@@ -110,6 +133,7 @@
       <div class="nav-links">
         <a href="#projects">Work</a>
         <a href="#about">About</a>
+        <a href="#resume">Resume</a>
         <a href="#contact">Contact</a>
       </div>
     </nav>
@@ -152,17 +176,38 @@
         <article class="project project--game" id="somethings-phishy" aria-labelledby="phishy-title">
           <div class="art art-game" aria-hidden="true"><div class="donut"></div></div>
           <div class="project-body">
-            <p class="project-type">Personal game project · In development</p>
-            <h3 id="phishy-title">Somethings Phishy</h3>
-            <p>The police department’s donut and coffee fund has gone missing. In this 2D side-scroller, players collect evidence and learn how to spot phishing clues.</p>
+            <p class="project-type">Personal game project | Complete</p>
+            <h3 id="phishy-title">Something's Phishy</h3>
+            <p>The police department's donut and coffee fund has gone missing. In this completed 2D side-scroller, players gather 12 pieces of evidence, unlock new levels, and learn how to spot phishing clues.</p>
             <ul class="tags" aria-label="Technologies"><li>Godot</li><li>GDScript</li></ul>
+            <div class="actions"><a class="button button-primary" href="/game/">Play the game</a></div>
             <details>
               <summary>How the game works</summary>
-              <p class="detail-text">I’m designing the investigation around an evidence board that helps players connect clues. The final police report doubles as a quiz, so solving the case means putting what they learned into practice.</p>
+              <p class="detail-text">Players gather 12 clues, use an evidence board to unlock levels, and complete a final police report quiz to show what they learned about phishing.</p>
             </details>
           </div>
         </article>
       </div>
+    </section>
+
+    <section class="section" id="resume" aria-labelledby="resume-heading">
+      <h2 id="resume-heading">Resume</h2><div class="resume-card">
+        <p class="resume-contact">Milwaukee, WI | <a href="tel:+14149829328">414-982-9328</a> | <a href="mailto:Callmetez33@gmail.com">Callmetez33@gmail.com</a></p>
+        <p class="resume-summary"><strong>Creative and curious technology trainee</strong> building skills in C#, JavaScript, SQL, software development, databases, and game development. Brings a strong work ethic, attention to detail, adaptability, and experience in manufacturing, field operations, and team-based environments.</p>
+        <div class="resume-actions"><button class="button button-primary" type="button" onclick="document.getElementById('resume-details').open = true; window.print()">Print resume</button></div>
+        <details class="resume-details" id="resume-details"><summary>View full resume</summary><div class="resume-content">
+          <h3>Core competencies</h3><p>Creative problem-solving · Programming fundamentals · Software development concepts · Game design concepts · C# (currently learning) · JavaScript (currently learning) · SQL and database fundamentals · Godot Engine (beginner) · GDScript (currently learning) · Attention to detail · Technical troubleshooting · Team collaboration · Adaptability and organization · Workplace safety and procedures</p>
+          <h3>Professional experience</h3>
+          <h4>USIC | Milwaukee, WI — Utility Locator | 2026</h4><ul><li>Follow established procedures and safety requirements while completing assigned field tasks.</li><li>Locate and identify underground utility infrastructure using specialized equipment and established work processes.</li><li>Maintain accuracy and attention to detail when documenting and communicating field findings.</li><li>Manage assigned responsibilities independently while adapting to changing schedules and job requirements.</li><li>Communicate relevant information to support safe and accurate field operations.</li></ul>
+          <h4>Regal Rexnord | New Berlin, WI — Machine Operator | 2025–2026</h4><ul><li>Operated and monitored automated manufacturing equipment to ensure products met quality and production specifications.</li><li>Measured and visually inspected products for surface and dimensional defects using precision measuring instruments.</li><li>Read work orders, specifications, and blueprints to determine machine setups, production sequences, and operating requirements.</li><li>Adjusted machine settings, including temperature, pressure, speed, and cycle times, to maintain proper production conditions.</li><li>Identified equipment jams and malfunctions and made necessary adjustments to support consistent production.</li><li>Followed workplace safety procedures and maintained attention to detail in a fast-paced manufacturing environment.</li></ul>
+          <h4>GreenCorps Chicago | Chicago, IL — Crew Member | 2023–2024</h4><ul><li>Maintained natural areas, including forests, wetlands, and prairies, by removing invasive plant species and supporting ecological restoration.</li><li>Operated landscaping and restoration equipment, including chainsaws, chippers, loppers, and pruners.</li><li>Prepared work sites for landscape installations and maintained completed projects through weeding, edging, and mulching.</li><li>Loaded, unloaded, and maintained equipment and materials to support daily operations.</li><li>Followed project plans and landscaping designs to complete assigned work accurately.</li><li>Collaborated with crew members to complete projects while maintaining safety and productivity standards.</li></ul>
+          <h4>MV Transportation | Chicago, IL — Bus Attendant | 2022–2023</h4><ul><li>Helped ensure the safety and well-being of students during morning and afternoon transportation.</li><li>Assisted drivers with daily vehicle inspections and maintained a clean and safe bus environment.</li><li>Communicated bus safety rules and provided guidance to students to encourage safe behavior.</li><li>Used conflict-resolution skills to address student concerns and maintain a positive transportation environment.</li><li>Worked closely with drivers to support reliable and organized transportation services.</li></ul>
+          <h3>Personal projects and technical development</h3><h4>Something’s Phishy — Completed personal game project</h4><ul><li>Created a 2D side-scrolling game in Godot with GDScript to make cybersecurity learning interactive.</li><li>Designed an investigation where players collect evidence, connect clues on an evidence board, and answer a quiz through a final police report.</li><li>Built programming, debugging, game design, and iterative problem-solving skills through hands-on development.</li></ul>
+          <h3>Education and professional development</h3><h4>I.C. Stars | Milwaukee, WI — Technology, Business &amp; Leadership Training Program | August 2026–Present</h4><ul><li>Develop technical and programming knowledge through hands-on projects and collaborative learning.</li><li>Build experience with SQL, relational databases, and data management.</li><li>Participate in technology projects involving problem-solving, teamwork, and technical development.</li><li>Gain experience with development tools, project management workflows, and professional practices.</li><li>Strengthen communication, organization, and leadership skills through team-based activities.</li></ul>
+          <h4>North Lawndale College Prep | Chicago, IL — High School Diploma | 2018</h4>
+          <h3>Certifications and additional training</h3><p>GreenCorps Chicago | 2023</p><ul><li>First Aid and CPR Certification</li><li>10-Hour OSHA Safety and Health Standards Certification</li><li>40-Hour Hazmat Certification</li><li>Illinois Pesticide License</li><li>Midwest Ecological Prescription Burn Certification</li><li>Horticulture Plant Basics Training</li><li>Invasive Species Identification Training</li><li>Green Infrastructure Training</li></ul>
+          <h3>Technical learning</h3><ul><li><strong>Programming:</strong> C#, JavaScript fundamentals, programming logic, and debugging.</li><li><strong>Databases:</strong> SQL, relational database concepts, and data filtering.</li><li><strong>Game development:</strong> Godot Engine, GDScript, and game design fundamentals.</li><li><strong>Development:</strong> Technical problem-solving, project workflows, and collaborative development.</li></ul>
+        </div></details></div>
     </section>
 
     <section class="section about" id="about" aria-labelledby="about-heading">
@@ -178,13 +223,13 @@
         <h2 id="contact-heading">Let’s connect.</h2>
         <p class="contact-copy">I’m interested in web development, UX, and game development. Feel free to reach out about my work or a project you’re building.</p>
         <div class="actions">
-          <a class="button button-primary" href="mailto:chale@icstars.org">Email me</a>
+          <a class="button button-primary" href="mailto:Callmetez33@gmail.com">Email me</a>
           <a class="button button-secondary" href="https://www.linkedin.com/in/cortez-hale-7aa502301/">LinkedIn</a>
           <a class="button button-secondary" href="https://github.com/haletez">GitHub</a>
         </div>
       </div>
     </section>
   </main>
-  <footer class="footer wrap"><span>© 2026 Cortez Hale</span><a href="#top">Back to top</a></footer>
+  <footer class="footer wrap"><span>Copyright 2026 Cortez Hale</span><a href="#top">Back to top</a></footer>
 </body>
 </html>
